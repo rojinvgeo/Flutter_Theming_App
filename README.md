@@ -1,16 +1,20 @@
-# themes_app
+# Flutter Theming Demo 🎨
 
-A new Flutter project.
+A clean Flutter project demonstrating:
+- Light and Dark themes
+- Custom fonts
+- Reusable widgets (Cards, Buttons)
+- Organized theme structure for scalability
 
-## Getting Started
+## 🧱 Features
+- `AppTheme` manages light/dark themes
+- `AppColors` and `AppText` centralize styles
+- Reusable widgets adapt to the active theme
+- Toggle theme dynamically from AppBar
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 How to Run
+```bash
+flutter pub get
+flutter run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
